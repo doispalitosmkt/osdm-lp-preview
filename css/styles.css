@@ -271,8 +271,10 @@ figcaption b{display:block;font-weight:600}
 .btn:disabled{cursor:not-allowed}
 .btn:disabled:hover{background:var(--ink);color:#fff}
 .btn:disabled:active{transform:none}
-.todo-pill{display:none;width:max-content;align-items:center;gap:9px;margin-bottom:12px;padding:7px 14px 7px 11px;border-radius:40px;background:var(--mist);font-size:14px;font-weight:600;line-height:1.3}
-.todo-pill::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid var(--ink)}
+/* Aviso para o dev: só aparece enquanto data-endpoint estiver vazio */
+.todo-pill{display:none;width:fit-content;max-width:100%;align-items:stretch;margin-bottom:16px;border:2.5px solid #000;border-radius:40px;overflow:hidden;background:#FFE100;color:#000;font:700 15px/1.2 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.todo-pill b{display:flex;align-items:center;padding:10px 12px 10px 16px;background:#000;color:#FFE100;white-space:nowrap}
+.todo-pill span{padding:10px 18px 10px 13px}
 form[data-endpoint=""] .todo-pill{display:flex}
 .legal{margin-top:14px;font-size:14px;color:var(--soft)}
 .hp{position:absolute;left:-9999px}
@@ -432,6 +434,9 @@ html.locked body,html.locked .top{padding-right:var(--sbw,0)}
   .case-a>img{position:static;width:100%;height:240px}
   .case-a .case-t{grid-column:1}
   .case-b{min-height:380px}
+  .todo-pill{font-size:13px;letter-spacing:-.02em}
+  .todo-pill b{padding:10px 9px 10px 13px}
+  .todo-pill span{padding:10px 13px 10px 10px}
   .stage{height:480px;--cx:50%;--cy:58%;--r:128px}
   .node{width:90px;height:90px;font-size:14px;padding:6px}
   .you{width:92px;height:92px;font-size:24px}
